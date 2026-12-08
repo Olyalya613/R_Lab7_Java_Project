@@ -1,0 +1,43 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< ua.edu.sumdu:lab7-shopping-cart >-------------------
+[INFO] Building lab7-shopping-cart 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lab7-shopping-cart ---
+[INFO] Deleting /workspace/scratch/c6a621b80016/lab7-shopping-cart/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ lab7-shopping-cart ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/c6a621b80016/lab7-shopping-cart/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ lab7-shopping-cart ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ lab7-shopping-cart ---
+[INFO] Copying 4 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ lab7-shopping-cart ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug target 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.0:test (default-test) @ lab7-shopping-cart ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ShoppingCartTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.254 s -- in ShoppingCartTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.559 s
+[INFO] Finished at: 2026-12-08T07:36:52Z
+[INFO] ------------------------------------------------------------------------

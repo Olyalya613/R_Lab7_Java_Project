@@ -1,0 +1,37 @@
+commit 26995d1eb3d022dd2214762118e5c8b276c292cc
+Author: Lab 7 <lab7@example.invalid>
+Date:   Tue Dec 8 07:36:52 2026 +0000
+
+    refactor: extract column width calculation
+
+diff --git a/src/main/java/ShoppingCart.java b/src/main/java/ShoppingCart.java
+index 50c7258..a25bd52 100644
+--- a/src/main/java/ShoppingCart.java
++++ b/src/main/java/ShoppingCart.java
+@@ -93,12 +93,9 @@ public class ShoppingCart{
+        // column max length
+        int[] width = new int[]{0,0,0,0,0,0};
+        for (String[] line : lines)
+-           for (int i = 0; i < line.length; i++)
+-               width[i] = (int) Math.max(width[i], line[i].length());
+-           for (int i = 0; i < header.length; i++)
+-               width[i] = (int) Math.max(width[i], header[i].length());
+-           for (int i = 0; i < footer.length; i++)
+-               width[i] = (int) Math.max(width[i], footer[i].length());
++           adjustColumnWidth(width, line);
++           adjustColumnWidth(width, header);
++           adjustColumnWidth(width, footer);
+ 
+        // line length
+        int lineLength = width.length - 1;
+@@ -209,4 +206,10 @@ public class ShoppingCart{
+     private static void appendSeparator(StringBuilder sb, int lineLength) {
+         sb.append("-".repeat(lineLength)).append("\n");
+     }
++
++    private static void adjustColumnWidth(int[] width, String[] columns) {
++        for (int i = 0; i < width.length; i++) {
++            width[i] = Math.max(width[i], columns[i].length());
++        }
++    }
+ }
